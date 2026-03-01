@@ -10,6 +10,7 @@ Use the following spring setup parametes when initializing new services to maint
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.0.x-brightgreen?logo=springboot)
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
 ![Maven](https://img.shields.io/badge/Maven-4.0-C71A36?logo=apachemaven)
+![YAML Configuration](https://img.shields.io/badge/Config-YAML-e1e6ed?logo=yaml&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker)
 
 ### 🔧 Project Configuration
